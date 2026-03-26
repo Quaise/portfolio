@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quaise Mallick | AI/ML & Full-Stack Engineer</title>
+  <meta name="description"
+    content="Portfolio of Quaise Mallick – AI/ML Engineer specializing in Computer Vision, NLP, and Full-Stack Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">QM<span class="accent">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content reveal">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title">Hi, I'm <span class="neon-text">Quaise Mallick</span></h1>
+      <p class="hero-sub">AI / ML Engineer &nbsp;|&nbsp; Computer Vision &nbsp;|&nbsp; NLP &nbsp;|&nbsp; Full-Stack
+        Developer</p>
+      <div class="typing-container">
+        <span class="typing-prefix">&gt;&nbsp;</span>
+        <span class="typing-text" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">
+          <span class="btn-glow"></span>
+          View Projects
+        </a>
+        <a href="CV.pdf" class="btn btn-outline" download>
+          Download Resume
+        </a>
+        <a href="https://github.com/Quaise" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/quaise30/" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="avatar-wrapper">
+        <div class="avatar-rings">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+        </div>
+        <div class="avatar-core">
+          <div class="avatar-photo">
+            <img src="pic.jpg" alt="Quaise Mallick" />
+          </div>
+        </div>
+        <div class="floating-tags">
+          <div class="tag t1">Python</div>
+          <div class="tag t2">YOLOv8</div>
+          <div class="tag t3">React</div>
+          <div class="tag t4">NLP</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 01</span>
+        <h2>About <span class="neon-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <div class="about-card-header">
+            <div class="about-icon">🧠</div>
+            <h3>Who I Am</h3>
+          </div>
+          <p>I'm a <strong>Computer Science Engineering</strong> student at <span class="accent">Lovely Professional
+              University</span>, passionate about creating intelligent systems that solve real-world problems. I bridge
+            the gap between advanced AI research and practical full-stack implementation.</p>
+        </div>
+        <div class="about-card glass reveal">
+          <div class="about-card-header">
+            <div class="about-icon">🔬</div>
+            <h3>Research Focus</h3>
+          </div>
+          <ul class="about-list">
+            <li><span class="dot cyan"></span> Artificial Intelligence &amp; Machine Learning</li>
+            <li><span class="dot purple"></span> Computer Vision with OpenCV &amp; YOLO</li>
+            <li><span class="dot cyan"></span> Natural Language Processing</li>
+            <li><span class="dot purple"></span> Full-Stack Web Development</li>
+          </ul>
+        </div>
+        <div class="about-card glass reveal">
+          <div class="about-card-header">
+            <div class="about-icon">🎯</div>
+            <h3>Mission</h3>
+          </div>
+          <p>Building <strong>real-world intelligent systems</strong> that leverage ML and computer vision to solve
+            complex challenges. Every project is engineered with production quality in mind — from model training to
+            deployment.</p>
+        </div>
+        <div class="about-stats glass reveal">
+          <div class="stat-item">
+            <div class="stat-number neon-text">8.55</div>
+            <div class="stat-label">CGPA</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number neon-text">AIR 8</div>
+            <div class="stat-label">LPUNEST</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-number neon-text">Top 10</div>
+            <div class="stat-label">CTF Hack</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 02</span>
+        <h2>Technical <span class="neon-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">⌨️</span> Languages</h3>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info"><span>Python</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="95" style="--clr:#00d4ff"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80" style="--clr:#7b2fff"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>C++</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75" style="--clr:#00ffcc"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Java</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70" style="--clr:#00d4ff"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>C</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70" style="--clr:#7b2fff"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🧩</span> Frameworks & Libraries</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-color="cyan">React</span>
+            <span class="skill-tag" data-color="purple">Node.js</span>
+            <span class="skill-tag" data-color="green">Express.js</span>
+            <span class="skill-tag" data-color="cyan">Flask</span>
+            <span class="skill-tag" data-color="purple">OpenCV</span>
+            <span class="skill-tag" data-color="green">YOLOv8</span>
+            <span class="skill-tag" data-color="cyan">Scikit-learn</span>
+            <span class="skill-tag" data-color="purple">NLTK</span>
+            <span class="skill-tag" data-color="green">XGBoost</span>
+            <span class="skill-tag" data-color="cyan">TensorFlow</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🗄️</span> Databases & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-color="cyan">MongoDB</span>
+            <span class="skill-tag" data-color="purple">MySQL</span>
+            <span class="skill-tag" data-color="green">Git</span>
+            <span class="skill-tag" data-color="cyan">GitHub</span>
+            <span class="skill-tag" data-color="purple">Jupyter</span>
+            <span class="skill-tag" data-color="green">VS Code</span>
+            <span class="skill-tag" data-color="cyan">Postman</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🌟</span> Soft Skills</h3>
+          <div class="soft-skills">
+            <div class="soft-skill">
+              <div class="soft-icon">🧭</div><span>Strategic Planning</span>
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">👑</div><span>Leadership</span>
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">🤝</div><span>Conflict Management</span>
+            </div>
+            <div class="soft-skill">
+              <div class="soft-icon">🎤</div><span>Presentation Skills</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 03</span>
+        <h2>Featured <span class="neon-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass reveal">
+          <div class="project-header">
+            <div class="project-num">01</div>
+            <div class="project-badge">Computer Vision</div>
+          </div>
+          <h3 class="project-title">🚨 Smart Emergency Vehicle Clearance System</h3>
+          <p class="project-desc">Real-time emergency vehicle clearance intelligence using YOLOv8 and computer vision.
+            Detects emergency vehicles, reads number plates, and automatically clears ROI lanes with instant dashboard
+            alerts.</p>
+          <div class="project-features">
+            <div class="feature-item"><span class="feature-dot"></span> Vehicle detection via YOLOv8</div>
+            <div class="feature-item"><span class="feature-dot"></span> Number plate recognition</div>
+            <div class="feature-item"><span class="feature-dot"></span> ROI lane tracking system</div>
+            <div class="feature-item"><span class="feature-dot"></span> Flask + React live dashboard</div>
+            <div class="feature-item"><span class="feature-dot"></span> Real-time emergency alerts</div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">OpenCV</span>
+            <span class="stack-tag">YOLOv8</span>
+            <span class="stack-tag">Flask</span>
+            <span class="stack-tag">React</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Quaise/Smart-Emergency-Vehicle-Clearance-System.git" class="project-link">View
+              Code ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal">
+          <div class="project-header">
+            <div class="project-num">02</div>
+            <div class="project-badge">NLP / ML</div>
+          </div>
+          <h3 class="project-title">📊 Amazon Reviews Sentiment Analyzer</h3>
+          <p class="project-desc">ML-powered system that classifies Amazon product reviews into positive and negative
+            sentiments using advanced NLP techniques. Features multiple classifier models with comprehensive
+            preprocessing pipeline.</p>
+          <div class="project-features">
+            <div class="feature-item"><span class="feature-dot"></span> TF-IDF vectorization</div>
+            <div class="feature-item"><span class="feature-dot"></span> Text preprocessing pipeline</div>
+            <div class="feature-item"><span class="feature-dot"></span> Decision Tree, XGBoost, Random Forest</div>
+            <div class="feature-item"><span class="feature-dot"></span> Flask web interface</div>
+          </div>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLTK</span>
+            <span class="stack-tag">Scikit-learn</span>
+            <span class="stack-tag">Flask</span>
+            <span class="stack-tag">XGBoost</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Quaise/Amazon-Review-Sentiment-Analysis.git" class="project-link">View
+              Code ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 04</span>
+        <h2>Key <span class="neon-text">Achievements</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass reveal">
+          <div class="ach-icon">📄</div>
+          <div class="ach-content">
+            <div class="ach-badge">Research</div>
+            <h3>Research Paper Published</h3>
+            <p>Published in <strong>IJSREM</strong> — International Journal of Scientific Research in Engineering and
+              Management</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+        <div class="achievement-card glass reveal">
+          <div class="ach-icon">🔐</div>
+          <div class="ach-content">
+            <div class="ach-badge">Hackathon</div>
+            <h3>Top 10 – RCSCTF24</h3>
+            <p>Achieved <strong>Top 10</strong> position in the prestigious Cyber Security CTF Hackathon 2024</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+        <div class="achievement-card glass reveal">
+          <div class="ach-icon">🏅</div>
+          <div class="ach-content">
+            <div class="ach-badge">Entrance Exam</div>
+            <h3>AIR 8 – LPUNEST</h3>
+            <p>Secured <strong>All India Rank 8</strong> in LPUNEST with a score of <strong>380/400</strong></p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 05</span>
+        <h2>Education <span class="neon-text">Journey</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <div class="edu-header">
+              <h3>🏛️ Lovely Professional University</h3>
+              <span class="edu-date">2022 – Present</span>
+            </div>
+            <p class="edu-degree">B.Tech – Computer Science Engineering</p>
+            <div class="edu-grade">CGPA: <span class="neon-text">8.55</span></div>
+            <div class="edu-tags">
+              <span class="edu-tag">AI / ML</span>
+              <span class="edu-tag">Data Structures</span>
+              <span class="edu-tag">Computer Vision</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <div class="edu-header">
+              <h3>🏫 Chinmaya Vidyalaya</h3>
+              <span class="edu-date">2021 – 2022</span>
+            </div>
+            <p class="edu-degree">Intermediate (Class XII)</p>
+            <div class="edu-grade">Score: <span class="neon-text">71%</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <div class="edu-header">
+              <h3>🏫 Kendriya Vidyalaya</h3>
+              <span class="edu-date">2019 – 2020</span>
+            </div>
+            <p class="edu-degree">Matriculation (Class X)</p>
+            <div class="edu-grade">Score: <span class="neon-text">94.6%</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 06</span>
+        <h2>Certifications <span class="neon-text">&amp; Badges</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card glass reveal">
+          <div class="cert-logo">🏛️</div>
+          <div class="cert-info">
+            <h4>Introduction to IoT</h4>
+            <p>IIT Kharagpur – NPTEL</p>
+            <div class="cert-badge">Verified</div>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="cert-logo">🤖</div>
+          <div class="cert-info">
+            <h4>AI Powered NLP</h4>
+            <p>Algo Tutor</p>
+            <div class="cert-badge">Verified</div>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="cert-logo">🏛️</div>
+          <div class="cert-info">
+            <h4>Social Networks</h4>
+            <p>IIT Madras</p>
+            <div class="cert-badge">Verified</div>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="cert-logo">🌐</div>
+          <div class="cert-info">
+            <h4>Google Networking</h4>
+            <p>Coursera</p>
+            <div class="cert-badge">Verified</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 07</span>
+        <h2>Get In <span class="neon-text">Touch</span></h2>
+        <p class="section-sub">Open to internships, research collaborations, and exciting AI/ML projects.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <div class="contact-item glass">
+            <div class="contact-icon">📧</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:quaisemallick.wha@gmail.com" class="contact-value">quaisemallick.wha@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon">📱</div>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a href="tel:+918002355970" class="contact-value">+91-8002355970</a>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/quaise30/" target="_blank" class="social-btn linkedin">LinkedIn ↗</a>
+            <a href="https://github.com/Quaise" target="_blank" class="social-btn github">GitHub ↗</a>
+            <a href="mailto:quaisemallick.wha@gmail.com" class="social-btn email">Email ↗</a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-header">
+            <span class="form-tag">Initiate Connection</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Your Name</label>
+            <input type="text" class="form-input" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-input" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-input" placeholder="Internship Opportunity / Collaboration" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-input form-textarea" placeholder="Tell me about your project or opportunity..."
+              rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span class="btn-glow"></span>
+            Transmit Message 🚀
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-logo">QM<span class="accent">.</span></div>
+      <p class="footer-text">Designed &amp; built by <span class="neon-text">Quaise Mallick</span> · 2025</p>
+      <p class="footer-copy">AI/ML Engineer · Computer Vision · Full-Stack Developer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
